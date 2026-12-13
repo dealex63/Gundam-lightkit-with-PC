@@ -1,0 +1,32 @@
+{
+  "_comment": "Extracted 2026-12-11 from com.Tianlai.light heap (frida scan). Static, device has no network so localKey never rotates.",
+  "name": "kosmos-Strike Freedom 2",
+  "mac": "DC:23:51:54:90:CF",
+  "devId": "eb8aa84mzmzlizsm",
+  "uuid": "uuid4d1d51ffddfb",
+  "localKey": ">0)axt+`?cM[j5d<",
+  "localKey_hex": "3e30296178742b603f634d5b6a35643c",
+  "secKey": "!Cmvfq1!MXKX@}nr",
+  "productId": "okwiepku",
+  "gatt": {
+    "service": "0000fd50-0000-1000-8000-00805f9b34fb",
+    "write_char": "00000001-0001-1001-8001-00805f9b07d0",
+    "notify_char": "00000002-0001-1001-8001-00805f9b07d0"
+  },
+  "frame_format": "ATT write value = 00 <seq?> 20 05 <IV[16]> <AES-128-CBC ciphertext>; securityFlag=5",
+  "observed_cmds": {
+    "0x0027": "dp send -> payload 01 01 00 01 <01|00> = power on/off",
+    "0x8006": "dp response/ack",
+    "0x0003": "FUN_SENDER_DEVICE_STATUS (negotiation/status), securityFlag 5",
+    "0x8011": "FUN_RECEIVE_TIME1_REQ (time sync)"
+  },
+  "session_keys_observed": {
+    "session_A": "e1c0006f789cd5f2e300f9a4153bfb0a",
+    "session_B": "c0f4283f6aadc846170319336da17210",
+    "session_C_dp": "4e55d5814fa90ef0e143b30002175ded",
+    "session_C_handshake": "eb683327031bb29a8e80c3b8f987c7ca",
+    "session_C_negotiation": "cb6c59d49ca374806f2121957eb3dcf9",
+    "log_line_example": "request pack: key=AC6F2AA501288E0E6A77D833C5EFABB3 iv=4394312064D6ABEE72B7DA4D53E4B0BF securityFlag:5 code:32785"
+  },
+  "handshake_plaintext_example": "00000002 00000000 0001 002e | uuid4d1d51ffddfb | >0)axt... | eb8aa84mzmzlizsm"
+}
