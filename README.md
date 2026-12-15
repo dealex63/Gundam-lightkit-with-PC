@@ -10,13 +10,9 @@ device, so the script cannot be pointed at a different light kit.
 
 ## Prerequisites
 
-- A PC with a **Bluetooth Low Energy** adapter (desktops without Bluetooth will not work at all).
-- **Windows 10 or 11** with the built-in Bluetooth stack (the script uses `bleak` on top of it).
-- **Python 3.10 or newer**.
-## Prerequisites
-
 - A PC with **Bluetooth Low Energy** (a desktop without Bluetooth will not work).
-- **Windows 10 or 11**, and **Python 3.10 or newer**.
+- **Windows 10 or 11**.
+- **Python 3.10 or newer**.
 - Install two packages:
 
   ```
